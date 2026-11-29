@@ -5,7 +5,7 @@
 [Rule]
 DOMAIN,gs-loc.apple.com,REJECT-DROP
 DOMAIN,gs-loc-cn.apple.com,REJECT-DROP
-DOMAIN,iphone-ld.apple.com,REJECT-DROP
+#DOMAIN,iphone-ld.apple.com,REJECT-DROP
 DOMAIN,gspe79-ssl.ls.apple.com,REJECT-DROP
 DOMAIN,gspe85-ssl.ls.apple.com,REJECT-DROP
 DOMAIN,bluedot.is.autonavi.com,REJECT-DROP

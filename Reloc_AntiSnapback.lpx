@@ -5,7 +5,6 @@
 [Rule]
 DOMAIN,gs-loc.apple.com,REJECT-DROP
 DOMAIN,gs-loc-cn.apple.com,REJECT-DROP
-DOMAIN,gspe19-2-cn-ssl.ls.apple.com,REJECT-DROP
 DOMAIN,iphone-ld.apple.com,REJECT-DROP
 DOMAIN,gsp10-ssl.apple.com,REJECT-DROP
 DOMAIN,gspe79-ssl.ls.apple.com,REJECT-DROP

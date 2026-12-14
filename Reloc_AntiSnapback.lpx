@@ -12,7 +12,7 @@ DOMAIN,gspe85-ssl.ls.apple.com,REJECT
 DOMAIN-WILDCARD,cl[0-9]*.apple.com,REJECT
 DOMAIN-WILDCARD,gsp[0-9]*-ssl.apple.com,REJECT
 DOMAIN-WILDCARD,gsp[!e]*-ssl.ls.apple.com,REJECT
-###########################################################
+###############################################################
 #DOMAIN,gs-loc.apple.com,REJECT
 #DOMAIN,gs-loc.ls.apple.com,REJECT
 #DOMAIN,gs-loc.ls-apple.com.akadns.net,REJECT
